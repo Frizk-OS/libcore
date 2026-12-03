@@ -1,0 +1,18 @@
+option('cm11_root', type: 'string', value: '..',
+       description: 'Path to parent CM11/AOSP tree containing external/, bionic/, libnativehelper/, system/')
+option('ndk_sysroot', type: 'string', value: '../prebuilts/ndk/current/platforms/android-18/arch-arm',
+       description: 'Optional Android NDK sysroot for ARMv7 cross-builds')
+option('enable_rust', type: 'boolean', value: true,
+       description: 'Build and link Rust libcore_rust static library')
+option('enable_neon', type: 'feature', value: 'auto',
+       description: 'Use ARMv7 32-bit NEON assembly routines when targeting ARM')
+option('build_full_jni', type: 'boolean', value: true,
+       description: 'Compile all libcore JNI translation units (C23/C++23)')
+option('build_java', type: 'boolean', value: true,
+       description: 'Build libcore Java libraries (dex, core, conscrypt) via Meson')
+option('build_docs', type: 'boolean', value: false,
+       description: 'Generate libcore Javadoc documentation (replaces Docs.mk)')
+option('build_benchmarks', type: 'boolean', value: false,
+       description: 'Enable Caliper benchmarks module (replaces benchmarks/Android.mk; requires full framework/external classpath)')
+option('build_tests', type: 'boolean', value: true,
+       description: 'Build and register native, Java, and Cargo unit tests')

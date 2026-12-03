@@ -1,0 +1,16 @@
+# Build outputs
+build/
+build-*/
+rust/target/
+
+# IDE & editor files
+.idea/
+.vscode/
+*.iml
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local workspace tooling
+skills/
